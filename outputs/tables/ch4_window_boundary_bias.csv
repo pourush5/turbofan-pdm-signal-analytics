@@ -1,0 +1,9 @@
+Subset,Window_Size,Test_Units_Shorter_Than_Window,Test_Units_Total,Pct_Test_Requiring_Padding,Train_Early_Cycles_Lost_Without_Padding,Train_Early_Cycles_Lost_Pct
+FD001,30,0,100,0.0,2320,14.01
+FD001,50,7,100,7.0,3920,23.67
+FD002,30,6,259,2.32,6032,13.88
+FD002,50,24,259,9.27,10192,23.45
+FD003,30,0,100,0.0,2320,11.59
+FD003,50,3,100,3.0,3920,19.59
+FD004,30,11,248,4.44,5771,11.71
+FD004,50,20,248,8.06,9751,19.78

@@ -1,0 +1,13 @@
+Subset,Health_Stage,Pct
+FD001,Healthy (>80),60.74
+FD001,Warning (31-80),24.24
+FD001,Critical (<=30),15.03
+FD002,Healthy (>80),60.83
+FD002,Warning (31-80),24.18
+FD002,Critical (<=30),14.99
+FD003,Healthy (>80),67.23
+FD003,Warning (31-80),20.23
+FD003,Critical (<=30),12.54
+FD004,Healthy (>80),67.07
+FD004,Warning (31-80),20.33
+FD004,Critical (<=30),12.6

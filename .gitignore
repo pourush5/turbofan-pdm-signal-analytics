@@ -1,0 +1,32 @@
+# Third-party reference papers
+[1-8].pdf
+
+# Academic drafts, original notebook/outputs & partner additions
+FinalThesis.pdf
+Draft_Thesis.pdf
+ThesisProject_DVA.pdf
+Final_ThesisProject_DVA_V3.docx
+IEEE_CMAPSS_Combined_Paper.docx
+Thesis_Chapters_3_to_6_Completed.md
+V3_Exact_Additions.md
+CMAPSS_Thesis_Complete_Pipeline.ipynb
+cmapss_outputs/
+Thesis_additions/
+*.pptx
+*.docx
+
+# Raw datasets & serialized binaries (notebook auto-downloads CMAPSS)
+CMAPSSData/
+data/
+*.zip
+*.npz
+*.joblib
+
+# Python / Jupyter / OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

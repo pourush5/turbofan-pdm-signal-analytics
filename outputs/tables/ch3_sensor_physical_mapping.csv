@@ -1,0 +1,25 @@
+Channel,Physical_Description,Unit,Subsystem,Expected_Behavior
+op1,Altitude,ft,Flight Envelope,Operating Setting
+op2,Mach Number,Mach,Flight Envelope,Operating Setting
+op3,Throttle Resolver Angle (TRA),deg,Flight Envelope,Operating Setting
+s1,Total temperature at fan inlet (T2),°R,Fan Inlet,Ambient/Constant
+s2,Total temperature at LPC outlet (T24),°R,LPC,Degradation Sensitive
+s3,Total temperature at HPC outlet (T30),°R,HPC,Degradation Sensitive
+s4,Total temperature at LPT outlet (T50),°R,LPT,Degradation Sensitive
+s5,Pressure at fan inlet (P2),psia,Fan Inlet,Ambient/Constant
+s6,Total pressure in bypass-duct (P15),psia,Bypass Duct,Near-Constant/Discrete
+s7,Total pressure at HPC outlet (P30),psia,HPC,Degradation Sensitive
+s8,Physical fan speed (Nf),rpm,Fan,Degradation Sensitive
+s9,Physical core speed (Nc),rpm,Core / HPC,Degradation Sensitive
+s10,Engine pressure ratio (epr = P50/P2),-,Engine Overall,Constant
+s11,Static pressure at HPC outlet (Ps30),psia,HPC,Degradation Sensitive
+s12,Ratio of fuel flow to Ps30 (phi),pps/psi,Fuel System,Degradation Sensitive
+s13,Corrected fan speed (NRf),rpm,Fan,Degradation Sensitive
+s14,Corrected core speed (NRc),rpm,Core / HPC,Degradation Sensitive
+s15,Bypass Ratio (BPR),-,Airflow / Fan,Degradation Sensitive
+s16,Burner fuel-air ratio (farB),-,Combustor,Constant
+s17,Bleed Enthalpy (htBleed),-,Thermodynamic / Bleed,Degradation Sensitive
+s18,Demanded fan speed (Nf_dmd),rpm,Control Demand,Constant/Regime-Fixed
+s19,Demanded corrected fan speed (PCNfR_dmd),pct,Control Demand,Constant/Regime-Fixed
+s20,HPT coolant bleed (W31),lbm/s,HPT Cooling,Degradation Sensitive
+s21,LPT coolant bleed (W32),lbm/s,LPT Cooling,Degradation Sensitive

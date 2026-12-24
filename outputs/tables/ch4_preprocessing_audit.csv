@@ -1,0 +1,5 @@
+Subset,Train_Units,Val_Units,Train_Rows,Val_Rows,Regimes_k,Extreme_IQR_Clipped_Cells_Train,Extreme_IQR_Clipped_Pct,Val_Roughness_RegimeNorm,Val_Roughness_MA5,Val_Roughness_db4,Noise_Reduction_MA5_Pct,Noise_Reduction_db4_Pct,Elapsed_Sec
+FD001,80,20,16561,4070,1,1260,0.5852,0.5129,0.1042,0.0349,79.68,93.2,0.83
+FD002,208,52,43464,10295,6,3183,0.5633,0.6789,0.138,0.0508,79.67,92.51,16.75
+FD003,80,20,20012,4708,1,3083,1.1851,0.3634,0.0755,0.0276,79.23,92.4,0.84
+FD004,199,50,49294,11955,6,6065,0.9464,0.5072,0.1031,0.0375,79.67,92.6,17.01

@@ -1,0 +1,5 @@
+Subset,Operating_Conditions,Fault_Modes,Fault_Description,Train_Units,Train_Rows,Test_Units,Test_Rows,Train_Min_Cycles,Train_Median_Cycles,Train_Mean_Cycles,Train_Max_Cycles,Train_IQR_Cycles,Test_Min_Observed_Cycles,Test_Max_Observed_Cycles,Test_True_RUL_Min,Test_True_RUL_Median,Test_True_RUL_Max
+FD001,1,1,HPC Degradation,100,20631,100,13096,128,199.0,206.31,362,52.25,31,303,7,86.0,145
+FD002,6,1,HPC Degradation,260,53759,259,33991,128,199.0,206.77,378,56.25,21,367,6,80.0,194
+FD003,1,2,HPC + Fan Degradation,100,24720,100,16596,145,220.5,247.2,525,90.0,38,475,6,77.5,145
+FD004,6,2,HPC + Fan Degradation,249,61249,248,41214,128,234.0,245.98,543,100.0,19,486,6,88.0,195

@@ -1,0 +1,17 @@
+Subset,Feature_Set,Val_Accuracy,Val_Macro_F1
+FD001,1_Raw_14Sensors,0.8543,0.821
+FD001,2_RegimeNorm_14Sensors,0.8538,0.8202
+FD001,3_RegNorm+db4_14Sensors,0.8681,0.8432
+FD001,4_RegNorm+db4+HIs (17f),0.8624,0.836
+FD002,1_Raw_14Sensors,0.8178,0.7767
+FD002,2_RegimeNorm_14Sensors,0.8154,0.7745
+FD002,3_RegNorm+db4_14Sensors,0.8289,0.7949
+FD002,4_RegNorm+db4+HIs (17f),0.8269,0.792
+FD003,1_Raw_14Sensors,0.8791,0.8333
+FD003,2_RegimeNorm_14Sensors,0.88,0.8343
+FD003,3_RegNorm+db4_14Sensors,0.8605,0.8194
+FD003,4_RegNorm+db4+HIs (17f),0.8543,0.8126
+FD004,1_Raw_14Sensors,0.8263,0.7605
+FD004,2_RegimeNorm_14Sensors,0.8268,0.7627
+FD004,3_RegNorm+db4_14Sensors,0.8343,0.7739
+FD004,4_RegNorm+db4+HIs (17f),0.8334,0.7777
